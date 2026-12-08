@@ -10,10 +10,11 @@ missing from .env.example:
   NEW
 different value:
   API_KEY
+  DEBUG
 empty in .env.example:
   DEBUG
 
-1 same, 2 different, 1 only in .env.example, 1 only in .env
+0 same, 2 different, 1 only in .env.example, 1 only in .env
 ```
 
 ## Use
